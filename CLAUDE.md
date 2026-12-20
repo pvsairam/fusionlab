@@ -1,0 +1,1 @@
+Read AGENTS.md, README.md, ROADMAP.md and HANDOFF.md in full before changing the project. AGENTS.md is the canonical specification, not this short entry point. Follow the user's approved Three.js model, book layout, natural English, verification-first documentation and definition of done.
